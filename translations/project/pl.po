@@ -5,7 +5,7 @@ msgstr "Project-Id-Version: BIMCraft\nLanguage: pl\nLast-Translator: OpenAI\nMIM
 
 #: crates/core/src/sheet.rs:627
 msgid "AS INDICATED"
-msgstr "ZGODNIE Z OZNACZENIEM"
+msgstr "WEDŁUG RYSUNKU"
 
 #: crates/core/src/title_starters.rs:76
 msgid "Address"
@@ -18,7 +18,7 @@ msgstr "Nawiewnik"
 #: crates/core/src/title_starters.rs:45
 #: crates/core/src/title_starters.rs:126
 msgid "Approved by"
-msgstr "Zatwierdził(a)"
+msgstr "Zatwierdził"
 
 #: crates/core/src/schedule.rs:224
 #: crates/core/src/schedule.rs:281
@@ -95,7 +95,7 @@ msgstr "Krzesło"
 #: crates/core/src/title_starters.rs:85
 #: crates/core/src/title_starters.rs:126
 msgid "Checked by"
-msgstr "Sprawdzone przez"
+msgstr "Sprawdził"
 
 #: crates/core/src/panel_schedule.rs:268
 #: crates/core/src/panel_schedule.rs:276
@@ -148,7 +148,7 @@ msgstr "Liczba"
 
 #: crates/core/src/title_starters.rs:44
 msgid "Created by"
-msgstr "Utworzono przez"
+msgstr "Utworzył"
 
 #: crates/core/src/fills.rs:412
 msgid "Crosshatch"
@@ -230,7 +230,7 @@ msgstr "Rozdzielnica"
 
 #: crates/core/src/panel_schedule.rs:352
 msgid "Distribution System"
-msgstr "Układ rozdziału"
+msgstr "System dystrybucyjny"
 
 #: crates/core/src/schedule.rs:130
 msgid "Door Schedule"
@@ -255,7 +255,7 @@ msgstr "Rozwierane dwuskrzydłowe"
 #: crates/core/src/title_starters.rs:64
 #: crates/core/src/title_starters.rs:84
 msgid "Drawn by"
-msgstr "Narysowane przez"
+msgstr "Wykonał"
 
 #: crates/core/src/fixtures.rs:423
 msgid "Earthing Electrode"
@@ -466,16 +466,16 @@ msgstr "Poziome"
 #: crates/core/src/schedule.rs:717
 #: crates/core/src/schedule.rs:736
 msgid "Host"
-msgstr "Element nadrzędny"
+msgstr "Element bazowy"
 
 #: crates/core/src/schedule.rs:512
 msgid "Host Mark"
-msgstr "Oznaczenie elementu nadrzędnego"
+msgstr "Oznaczenie elementu bazowego"
 
 #: crates/core/src/schedule.rs:718
 #: crates/core/src/schedule.rs:737
 msgid "Host Type"
-msgstr "Typ elementu nadrzędnego"
+msgstr "Typ elementu bazowego"
 
 #: crates/core/src/fixtures.rs:433
 msgid "Inspection Box"
@@ -748,11 +748,11 @@ msgstr "Projekt"
 
 #: crates/core/src/title_starters.rs:56
 msgid "Project no."
-msgstr "Nr projektu."
+msgstr "Nr projektu"
 
 #: crates/core/src/commands.rs:12909
 msgid "Property Line"
-msgstr "Linia granicy działki"
+msgstr "Linia graniczna działki"
 
 #: crates/core/src/render.rs:5596
 msgid "REDUNDANT"
@@ -795,7 +795,7 @@ msgstr "Rola"
 
 #: crates/core/src/model.rs:5256
 msgid "Roller"
-msgstr "Rolka"
+msgstr "Roleta"
 
 #: crates/core/src/model.rs:6512
 msgid "Roof tiles"
@@ -837,7 +837,7 @@ msgstr "Skala"
 
 #: crates/core/src/scope_box.rs:664
 msgid "Scope Box"
-msgstr "Ramka zakresu"
+msgstr "Pole zakresu"
 
 #: crates/core/src/model.rs:6508
 msgid "Screed"
@@ -860,7 +860,7 @@ msgstr "Powierzchnia przekroju"
 
 #: crates/core/src/model.rs:5255
 msgid "Sectional"
-msgstr "Przekrojowy"
+msgstr "Segmentowe"
 
 #: crates/core/src/schedule.rs:513
 msgid "Shape"
@@ -889,7 +889,7 @@ msgstr "Lista arkuszy"
 
 #: crates/core/src/title_starters.rs:68
 msgid "Sheet no."
-msgstr "Nr arkusza."
+msgstr "Nr arkusza"
 
 #: crates/core/src/title_starters.rs:60
 msgid "Sheet title"
@@ -976,7 +976,7 @@ msgstr "Przestrzeń"
 
 #: crates/core/src/panel_schedule.rs:328
 msgid "Spare"
-msgstr "Zapas"
+msgstr "Zapasowy"
 
 #: crates/core/src/steel.rs:543
 msgid "Steel List"
@@ -988,7 +988,7 @@ msgstr "Podsumowanie stali"
 
 #: crates/core/src/schedule.rs:723
 msgid "Stock Length"
-msgstr "Długość pręta handlowego"
+msgstr "Długość handlowa"
 
 #: crates/core/src/model.rs:5249
 msgid "Swing"
@@ -1034,7 +1034,7 @@ msgstr "Tytuł"
 
 #: crates/core/src/commands.rs:12951
 msgid "Toposolid"
-msgstr "Bryła topograficzna"
+msgstr "Bryła terenu"
 
 #: crates/core/src/sheet.rs:548
 #: crates/core/src/takeoff.rs:326
@@ -1052,7 +1052,7 @@ msgstr "Głębokość stopnicy"
 #: crates/core/src/panel_schedule.rs:271
 #: crates/core/src/panel_schedule.rs:276
 msgid "Trip"
-msgstr "Zadziałanie zabezpieczenia"
+msgstr "Prąd wyzwalania"
 
 #: crates/core/src/model.rs:2316
 #: crates/core/src/takeoff.rs:318
