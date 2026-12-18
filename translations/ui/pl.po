@@ -200,7 +200,7 @@ msgstr "<Według szkicu>"
 
 #: crates/ui-egui/src/editor.rs:1558
 msgid "<Default>"
-msgstr ""
+msgstr "(Domyślnie)"
 
 #: crates/ui-egui/src/properties.rs:3643
 #: crates/ui-egui/src/sketch.rs:1803
@@ -256,7 +256,7 @@ msgstr "<brak>"
 
 #: crates/ui-egui/src/editor/edit_label.rs:395
 msgid "A .bimparams, table or shared parameters file"
-msgstr ""
+msgstr "Plik .bimparams, tabela lub plik parametrów udostępnionych"
 
 #: crates/ui-egui/src/publisher.rs:878
 msgid "A / makes a folder; {{ and }} are braces"
@@ -276,7 +276,7 @@ msgstr "Projekt BIMCraft, plik IFC lub plik Revit."
 
 #: crates/ui-rune/src/app/types.rs:274
 msgid "A Framing System type needs a Framing Rule."
-msgstr ""
+msgstr "Typ systemu szkieletowego wymaga reguły szkieletowania."
 
 #: crates/ui-egui/src/materials.rs:627
 msgid "A JPG or PNG of up to {} MB, kept at up to {} px a side"
@@ -485,7 +485,7 @@ msgstr "Trwa łączenie: zaczekaj"
 
 #: crates/ui-egui/src/editor/edit_label.rs:99
 msgid "A label shows at least one parameter: pick one on the left and add it."
-msgstr ""
+msgstr "Etykieta pokazuje co najmniej jeden parametr: wybierz go po lewej stronie i dodaj."
 
 #: crates/ui-egui/src/editor/sketch_dims.rs:276
 msgid "A labelled dimension is its parameter's value: change it in Family Types."
@@ -505,7 +505,7 @@ msgstr "Spocznik rampy jest za krótki. Wydłuż go."
 
 #: crates/ui-rune/src/app/types.rs:252
 msgid "A layer's function is Structure, Substrate, Thermal, Membrane or Finish."
-msgstr ""
+msgstr "Funkcją warstwy jest Konstrukcja, Podłoże, Warstwa termoizolacyjna, Membrana lub Wykończenie."
 
 #: crates/ui-egui/src/shortcuts.rs:1502
 msgid "A letter or digit needs a modifier or a second key"
@@ -602,7 +602,7 @@ msgstr "Nowy arkusz"
 
 #: crates/ui-egui/src/lib.rs:6834
 msgid "A new sheet, with the title block you pick"
-msgstr ""
+msgstr "Nowy arkusz z wybranym blokiem tytułowym"
 
 #: crates/ui-egui/src/editor/types_dialog.rs:247
 msgid "A new type, a copy of the type shown"
@@ -632,7 +632,7 @@ msgstr "Parametr musi mieć nazwę."
 
 #: crates/ui-egui/src/editor/edit_label.rs:265
 msgid "A parameter's name is words on one line, without braces or brackets."
-msgstr ""
+msgstr "Nazwa parametru składa się ze słów w jednym wierszu, bez nawiasów klamrowych ani kwadratowych."
 
 #: crates/ui-egui/src/codes.rs:109
 msgid "A part of the ramp rises too high without a landing. Add a landing."
@@ -732,19 +732,19 @@ msgstr "Skrypt jest uruchomiony: najpierw go zatrzymaj."
 
 #: crates/ui-rune/src/app/types.rs:319
 msgid "A section's density is kg/m³."
-msgstr ""
+msgstr "Gęstość przekroju podawana jest w kg/m³."
 
 #: crates/ui-rune/src/app/types.rs:297
 msgid "A section's depth is above zero."
-msgstr ""
+msgstr "Głębokość przekroju musi być większa od zera."
 
 #: crates/ui-rune/src/app/types.rs:308
 msgid "A section's plies are a whole number from 1 to 8."
-msgstr ""
+msgstr "Liczba warstw przekroju musi być liczbą całkowitą od 1 do 8."
 
 #: crates/ui-rune/src/app/types.rs:286
 msgid "A section's width is above zero."
-msgstr ""
+msgstr "Szerokość przekroju musi być większa od zera."
 
 #: crates/ui-egui/src/browser.rs:758
 msgid "A sheet's number changes in Properties."
@@ -787,11 +787,11 @@ msgstr "Własna tabela: kod, nazwa, #rrggbb"
 
 #: crates/ui-egui/src/notes.rs:745
 msgid "A text type needs a name"
-msgstr ""
+msgstr "Typ tekstu musi mieć nazwę"
 
 #: crates/ui-egui/src/editor/document.rs:778
 msgid "A title block is two-dimensional: draw it with Symbolic Line, Text, Label and Filled Region."
-msgstr ""
+msgstr "Blok tytułowy jest dwuwymiarowy: narysuj go za pomocą linii symbolicznej, tekstu, etykiety i regionu wypełnionego."
 
 #: crates/ui-rune/src/app/reading.rs:135
 msgid "A tool takes at most so many points"
@@ -1084,7 +1084,7 @@ msgstr "Dodaj parametr"
 #: crates/ui-egui/src/editor/edit_label.rs:217
 #: crates/ui-egui/src/editor/edit_label.rs:218
 msgid "Add Parameter to Label"
-msgstr ""
+msgstr "Dodaj parametr do etykiety"
 
 #: crates/core/src/commands.rs:761
 #: crates/ui-egui/src/lib.rs:4531
@@ -1626,12 +1626,12 @@ msgstr "Wzdłuż powierzchni"
 #: crates/ui-rune/src/discipline/framing_system.rs:316
 #: crates/ui-rune/src/discipline/framing_system.rs:320
 msgid "Along X"
-msgstr ""
+msgstr "Wzdłuż osi X"
 
 #: crates/ui-rune/src/discipline/framing_system.rs:317
 #: crates/ui-rune/src/discipline/framing_system.rs:320
 msgid "Along Y"
-msgstr ""
+msgstr "Wzdłuż osi Y"
 
 #: crates/ui-egui/src/reinforce.rs:102
 #: crates/ui-rune/src/messages.rs:23
@@ -2166,7 +2166,7 @@ msgstr "Obszar"
 
 #: crates/ui-egui/src/properties.rs:200
 msgid "Area Measured At"
-msgstr ""
+msgstr "Pomiar powierzchni w"
 
 #: crates/core/src/commands.rs:3505
 msgid "Area and Volume Computations"
@@ -2354,7 +2354,7 @@ msgstr "Co najmniej {} znaków"
 
 #: crates/core/src/codes/checks.rs:304
 msgid "At the finish faces"
-msgstr ""
+msgstr "Na powierzchniach wykończeniowych"
 
 #: crates/ui-egui/src/railingtype.rs:401
 msgid "At the start and end"
@@ -2362,7 +2362,7 @@ msgstr "Na początku i na końcu"
 
 #: crates/core/src/codes/checks.rs:305
 msgid "At the wall centre line"
-msgstr ""
+msgstr "Na osi ściany"
 
 #: crates/core/src/codes/checks.rs:259
 #: crates/core/src/model.rs:5757
@@ -3063,7 +3063,7 @@ msgstr "Panel odgałęzienia"
 #: crates/ui-egui/src/editor/edit_label.rs:455
 #: crates/ui-egui/src/editor/edit_label.rs:492
 msgid "Break"
-msgstr ""
+msgstr "Przerwij"
 
 #: crates/core/src/model.rs:6723
 msgid "Brick"
@@ -3120,11 +3120,11 @@ msgstr "Zbuduj bryłę"
 
 #: crates/ui-egui/src/site/mod.rs:527
 msgid "Build Shell for These…"
-msgstr ""
+msgstr "Utwórz powłokę dla tych…"
 
 #: crates/ui-egui/src/site/mod.rs:528
 msgid "Build Shell for the buildings this import made or updated"
-msgstr ""
+msgstr "Utwórz powłokę dla budynków utworzonych lub zaktualizowanych przez ten import"
 
 #: crates/ui-egui/src/site/mod.rs:136
 msgid "Build Shell: the outer walls, a floor at each storey, the roof and the doors of the selected buildings, as their OpenStreetMap tags describe them"
@@ -3263,7 +3263,7 @@ msgstr "Według widoku"
 
 #: crates/core/src/model.rs:5759
 msgid "By Wall"
-msgstr ""
+msgstr "Według ściany"
 
 #: crates/ui-egui/src/editor/options.rs:231
 msgid "By its category, sections cut it."
@@ -3567,7 +3567,7 @@ msgstr "Anuluj grupę"
 
 #: crates/ui-egui/src/editor/edit_label.rs:434
 msgid "Cancel New Parameter"
-msgstr ""
+msgstr "Anuluj nowy parametr"
 
 #: crates/ui-egui/src/linestyles/creator.rs:230
 msgid "Cancel Pattern"
@@ -3691,7 +3691,7 @@ msgstr "Nazwa kategorii"
 
 #: crates/ui-egui/src/editor/edit_label.rs:311
 msgid "Category Parameters"
-msgstr ""
+msgstr "Parametry kategorii"
 
 #: crates/ui-egui/src/graphics.rs:1252
 msgid "Category name search:"
@@ -4290,7 +4290,7 @@ msgstr "Kliknij formę, zagnieżdżone wystąpienie, płaszczyznę odniesienia, 
 
 #: crates/ui-egui/src/editor/cutting.rs:149
 msgid "Click a form: in the view, or its row in the forms list."
-msgstr ""
+msgstr "Kliknij formę w widoku lub jej wiersz na liście form."
 
 #: crates/ui-egui/src/lib.rs:8560
 msgid "Click a level line in this section or elevation: the pasted elements go onto it. Esc cancels."
@@ -4941,7 +4941,7 @@ msgstr "Kliknij, aby zaznaczyć; Tab wybiera element znajdujący się pod spodem
 
 #: crates/ui-egui/src/adaptive_view.rs:276
 msgid "Click to select, Tab for what's underneath, Ctrl adds; box: left to right inside, right to left touching; drag a point or arrow to move; Shift+middle orbits."
-msgstr ""
+msgstr "Kliknij, aby zaznaczyć; Tab przełącza elementy pod kursorem; Ctrl dodaje zaznaczenie; zaznaczenie ramką od lewej do prawej obejmuje elementy wewnątrz, od prawej do lewej — dotykające; przeciągnij punkt lub strzałkę, aby przesunąć; Shift+środkowy przycisk obraca widok."
 
 #: crates/ui-egui/src/lib.rs:8434
 msgid "Click to select, drag a box to select several. Shift and the middle button orbit, the middle button pans, the wheel zooms. Alt (Option on a Mac) and the left button stand in for the middle one."
@@ -5263,7 +5263,7 @@ msgstr "Zamknij nieaktywne widoki: pozostaw ten widok i po jednym widoku każdej
 #: crates/ui-egui/src/lib.rs:6200
 #: crates/ui-egui/src/lib.rs:8951
 msgid "Close Project"
-msgstr ""
+msgstr "Zamknij projekt"
 
 #: crates/ui-egui/src/codes.rs:1340
 msgid "Close Table"
@@ -5418,7 +5418,7 @@ msgstr "Tryb kolorów"
 
 #: crates/ui-egui/src/tabcolors.rs:114
 msgid "Colorized Tabs Properties"
-msgstr ""
+msgstr "Właściwości kolorowych kart"
 
 #: crates/ui-egui/src/cad.rs:92
 #: crates/ui-rune/src/messages.rs:87
@@ -5431,7 +5431,7 @@ msgstr "Kolory są przybliżonymi odpowiednikami standardowych kolorów w RGB."
 
 #: crates/ui-egui/src/tabcolors.rs:116
 msgid "Colors are assigned in order to the open projects and families, up to 10."
-msgstr ""
+msgstr "Kolory są przypisywane kolejno otwartym projektom i rodzinom, maksymalnie 10."
 
 #: crates/ui-egui/src/editor.rs:1775
 #: crates/ui-egui/src/editor.rs:1790
@@ -5763,7 +5763,7 @@ msgstr "Ciągły (połączony pochyłością)"
 
 #: crates/ui-rune/src/app/framing.rs:131
 msgid "Contour finished: {} members made, {} kept."
-msgstr ""
+msgstr "Kontur ukończony: utworzono {} elementów, zachowano {}."
 
 #: crates/core/src/commands.rs:1053
 msgid "Contours"
@@ -5892,7 +5892,7 @@ msgstr "Skopiowano {} wierszy rozdzielonych tabulatorami."
 
 #: crates/ui-rune/src/discipline/framing_members.rs:272
 msgid "Copied."
-msgstr ""
+msgstr "Skopiowano."
 
 #: crates/ui-egui/src/export/mod.rs:528
 msgid "Copies"
@@ -6077,7 +6077,7 @@ msgstr "Nie można otworzyć pliku: {}"
 
 #: crates/ui-egui/src/lib.rs:8878
 msgid "Could not open the folder: {}"
-msgstr ""
+msgstr "Nie można otworzyć folderu: {}"
 
 #: crates/ui-egui/src/shortcuts.rs:3938
 #: crates/ui-egui/src/shortcuts.rs:3953
@@ -6313,7 +6313,7 @@ msgstr "Utwórz nowy typ"
 
 #: crates/ui-egui/src/editor/edit_label.rs:431
 msgid "Create Parameter"
-msgstr ""
+msgstr "Utwórz parametr"
 
 #: crates/ui-egui/src/editor/dimensions.rs:27
 #: crates/ui-rune/src/ui/family/dims.rs:293
@@ -6582,23 +6582,23 @@ msgstr "Wzór pierwszego planu cięcia"
 #: crates/ui-egui/src/lib.rs:7758
 #: crates/ui-egui/src/shortcuts.rs:928
 msgid "Cut Geometry"
-msgstr ""
+msgstr "Wytnij geometrię"
 
 #: crates/ui-egui/src/editor/document.rs:1204
 msgid "Cut Geometry (GU): pick a form, then the form or void that cuts it; Uncut Geometry takes a cut back"
-msgstr ""
+msgstr "Wytnij geometrię (GU): wybierz formę, a następnie formę lub pustkę ją przecinającą; Cofnij wycięcie geometrii usuwa wycięcie"
 
 #: crates/ui-egui/src/lib.rs:7752
 msgid "Cut Geometry (GU): pick an element, then the component whose voids cut it. Uncut Geometry restores the cut material."
-msgstr ""
+msgstr "Wytnij geometrię (GU): wybierz element, a następnie komponent, którego pustki go przecinają. Cofnij wycięcie przywraca materiał."
 
 #: crates/ui-egui/src/editor/cutting.rs:71
 msgid "Cut Geometry: click the form that cuts it, or a void's row in the forms list. Esc lets the first form go."
-msgstr ""
+msgstr "Wytnij geometrię: kliknij formę przecinającą lub wiersz pustki na liście form. Esc rezygnuje z pierwszej formy."
 
 #: crates/ui-egui/src/editor/cutting.rs:69
 msgid "Cut Geometry: click the form to cut, in the view or in the forms list. Esc cancels."
-msgstr ""
+msgstr "Wytnij geometrię: kliknij formę do przecięcia w widoku lub na liście form. Esc anuluje."
 
 #: crates/ui-egui/src/materials.rs:641
 msgid "Cut Image Angle"
@@ -6688,7 +6688,7 @@ msgstr "Wytnij otwór w stropie nad schodami tam, gdzie wysokość przejścia je
 
 #: crates/ui-egui/src/editor/cutting.rs:97
 msgid "Cut and Join require a model family with editable forms."
-msgstr ""
+msgstr "Wycinanie i łączenie wymagają rodziny modelowej z edytowalnymi formami."
 
 #: crates/core/src/commands.rs:2939
 #: crates/ui-egui/src/clipboard.rs:130
@@ -6868,7 +6868,7 @@ msgstr "Domyślna grubość"
 #: crates/core/src/family/title_block.rs:276
 #: crates/ui-egui/src/select_title_block.rs:62
 msgid "Default Title Block"
-msgstr ""
+msgstr "Domyślny blok tytułowy"
 
 #: crates/ui-egui/src/standards.rs:125
 msgid "Default Units"
@@ -7176,11 +7176,11 @@ msgstr "Gęstość"
 
 #: crates/ui-rune/src/props/table.rs:127
 msgid "Density (kg/m³)"
-msgstr ""
+msgstr "Gęstość (kg/m³)"
 
 #: crates/ui-rune/src/discipline/framing_system.rs:160
 msgid "Density: `{}` is not kg/m³"
-msgstr ""
+msgstr "Gęstość: `{}` nie jest podana w kg/m³"
 
 #: crates/core/src/commands.rs:21508
 msgid "Dependent"
@@ -7445,11 +7445,11 @@ msgstr "Słownik"
 #: crates/ui-egui/src/editor/edit_label.rs:370
 #: crates/ui-egui/src/editor/edit_label.rs:380
 msgid "Dictionary File"
-msgstr ""
+msgstr "Plik słownika"
 
 #: crates/ui-egui/src/editor/edit_label.rs:397
 msgid "Dictionary Path"
-msgstr ""
+msgstr "Ścieżka słownika"
 
 #: crates/ui-egui/src/editor/types_dialog.rs:591
 msgid "Dictionary:"
@@ -7930,7 +7930,7 @@ msgstr "Narysuj strzałkę spadku"
 
 #: crates/ui-rune/src/app/framing.rs:122
 msgid "Draw at least three points for the contour."
-msgstr ""
+msgstr "Narysuj co najmniej trzy punkty konturu."
 
 #: crates/ui-egui/src/site/map.rs:305
 msgid "Draw box"
@@ -8002,7 +8002,7 @@ msgstr "Rysunek"
 
 #: crates/ui-egui/src/editor/options.rs:28
 msgid "Drawing Area"
-msgstr ""
+msgstr "Obszar rysunku"
 
 #: crates/ui-egui/src/export/mod.rs:664
 msgid "Drawing the preview…"
@@ -8141,7 +8141,7 @@ msgstr "Każda lokalizacja określa współrzędne współdzielone punktu geodez
 
 #: crates/ui-rune/src/discipline/framing_members.rs:221
 msgid "Each member by its key: a key that stays keeps its id and GUID while its place and section change."
-msgstr ""
+msgstr "Każdy element według klucza: zachowany klucz zatrzymuje identyfikator i GUID, a miejsce oraz przekrój mogą się zmienić."
 
 #: crates/ui-egui/src/standards.rs:211
 msgid "Each paper size's filing margin, borders and title block, mm. A standard defines A0 to A4; a copy may add sizes."
@@ -8149,7 +8149,7 @@ msgstr "Margines archiwizacyjny, obramowania i tabliczka rysunkowa dla każdego 
 
 #: crates/ui-egui/src/editor/edit_label.rs:448
 msgid "Each part's words go round its value; Break starts the next part on a new line."
-msgstr ""
+msgstr "Opis każdej części jest umieszczany obok jej wartości; Przerwij rozpoczyna następny element w nowym wierszu."
 
 #: crates/ui-egui/src/lineweights.rs:109
 msgid "Each pen's width on paper, mm, for dimensions, tags, text, grids, levels and marks, at any scale. Pen 0 is always a hairline."
@@ -8165,7 +8165,7 @@ msgstr "Każde ustawienie wstępne zachowuje własne palety, panele, narzędzia,
 
 #: crates/ui-egui/src/stairdisplay.rs:99
 msgid "Each stair as its type's Floor Plan Display says"
-msgstr ""
+msgstr "Każde schody zgodnie z ustawieniem Widok rzutu piętra ich typu"
 
 #: crates/ui-egui/src/classification.rs:238
 msgid "Each type"
@@ -8332,7 +8332,7 @@ msgstr "Edytuj rodzinę: zagnieżdżona rodzina otwiera się w tym oknie; użyj 
 
 #: crates/ui-egui/src/sketch.rs:1525
 msgid "Edit Family: this shared nested family isn't loaded in the project on its own; edit it from its host's family"
-msgstr ""
+msgstr "Edytuj rodzinę: ta udostępniona zagnieżdżona rodzina nie jest wczytana samodzielnie w projekcie; edytuj ją z rodziny jej gospodarza"
 
 #: crates/ui-egui/src/properties.rs:3692
 #: crates/ui-egui/src/properties.rs:5165
@@ -8365,7 +8365,7 @@ msgstr "Edytuj elementy nadrzędne: wskaż schody, rampy, stropy, dachy i bryły
 #: crates/ui-egui/src/editor/edit_label.rs:205
 #: crates/ui-egui/src/editor.rs:1678
 msgid "Edit Label"
-msgstr ""
+msgstr "Edytuj etykietę"
 
 #: crates/ui-egui/src/fillpatterns.rs:527
 #: crates/ui-egui/src/fillpatterns.rs:574
@@ -8772,7 +8772,7 @@ msgstr "Włącz automatyczne aktualizacje"
 
 #: crates/ui-egui/src/settings.rs:882
 msgid "Enable colored tabs"
-msgstr ""
+msgstr "Włącz kolorowe karty"
 
 #: crates/ui-egui/src/curtain.rs:423
 #: crates/ui-egui/src/properties.rs:208
@@ -9382,7 +9382,7 @@ msgstr "Dokument rodziny: {}"
 
 #: crates/ui-egui/src/editor/text_types.rs:123
 msgid "Family lettering"
-msgstr ""
+msgstr "Oznaczenia rodziny"
 
 #: crates/ui-egui/src/editor/document.rs:2863
 #: crates/ui-egui/src/editor/document.rs:3079
@@ -9861,7 +9861,7 @@ msgstr "Najpierw zakończ lub anuluj szkic."
 
 #: crates/ui-egui/src/editor/cutting.rs:100
 msgid "Finish or cancel the sketch first: Cut and Join work on forms, not on a sketch's lines."
-msgstr ""
+msgstr "Najpierw zakończ lub anuluj szkic: Wytnij i Połącz działają na formach, a nie na liniach szkicu."
 
 #: crates/ui-egui/src/fillpatterns.rs:780
 msgid "Finish or cancel the sketch first: a pattern's lines are picked in the plan."
@@ -10216,7 +10216,7 @@ msgstr "Składanie"
 
 #: crates/ui-egui/src/editor/options.rs:27
 msgid "Folding Marks"
-msgstr ""
+msgstr "Znaki składania"
 
 #: crates/ui-egui/src/editor/options.rs:141
 msgid "Follow Family"
@@ -10285,15 +10285,15 @@ msgstr "Forma"
 
 #: crates/ui-egui/src/editor/cutting.rs:209
 msgid "Form {} is joined to form {}, and cuts it."
-msgstr ""
+msgstr "Forma {} jest połączona z formą {}, którą przecina."
 
 #: crates/ui-egui/src/editor/cutting.rs:208
 msgid "Form {} no longer cuts form {}."
-msgstr ""
+msgstr "Forma {} już nie przecina formy {}."
 
 #: crates/ui-egui/src/editor/cutting.rs:207
 msgid "Form {} now cuts form {}."
-msgstr ""
+msgstr "Forma {} teraz przecina formę {}."
 
 #: crates/ui-egui/src/export/mod.rs:533
 #: crates/ui-egui/src/project_units.rs:292
@@ -10315,7 +10315,7 @@ msgstr "Formy i element nadrzędny"
 
 #: crates/ui-egui/src/editor/cutting.rs:210
 msgid "Forms {} and {} are not joined any more."
-msgstr ""
+msgstr "Formy {} i {} nie są już połączone."
 
 #: crates/ui-egui/src/editor/types_dialog.rs:271
 #: crates/ui-egui/src/parameters.rs:1666
@@ -10495,7 +10495,7 @@ msgstr "Ramowanie {}"
 
 #: crates/ui-rune/src/discipline/framing_system.rs:325
 msgid "Framing system list {}"
-msgstr ""
+msgstr "Lista systemów szkieletowych {}"
 
 #: crates/ui-egui/src/framing_ui.rs:1128
 msgid "Framing system saved with {} members."
@@ -10691,7 +10691,7 @@ msgstr "Najpierw określ obszar: zapytanie jest tworzone na podstawie jego obwie
 
 #: crates/ui-egui/src/site/mod.rs:269
 msgid "Give the area first: the systems offered are the ones for its place."
-msgstr ""
+msgstr "Najpierw podaj powierzchnię: oferowane systemy są dopasowane do jej lokalizacji."
 
 #: crates/ui-egui/src/classification.rs:611
 msgid "Give the selection this code"
@@ -10719,7 +10719,7 @@ msgstr "Idź"
 
 #: crates/ui-egui/src/view_house.rs:999
 msgid "Go Home"
-msgstr ""
+msgstr "Przejdź do początku"
 
 #: crates/ui-egui/src/editor/work_plane.rs:292
 #: crates/ui-egui/src/profile.rs:141
@@ -10931,7 +10931,7 @@ msgstr "Zmieniono grupę"
 #: crates/ui-egui/src/lib.rs:2108
 #: crates/ui-egui/src/settings.rs:897
 msgid "Group Tabs"
-msgstr ""
+msgstr "Grupuj karty"
 
 #: crates/ui-egui/src/parameters.rs:1055
 #: crates/ui-egui/src/parameters.rs:1663
@@ -11204,7 +11204,7 @@ msgstr "Linie niewidoczne"
 
 #: crates/ui-egui/src/lib.rs:2146
 msgid "Hidden tabs"
-msgstr ""
+msgstr "Ukryte karty"
 
 #: crates/core/src/shortcuts.rs:52
 #: crates/ui-egui/src/lib.rs:7284
@@ -11379,11 +11379,11 @@ msgstr "Godziny"
 
 #: crates/ui-egui/src/view_house.rs:1077
 msgid "House Colors"
-msgstr ""
+msgstr "Kolory widoku"
 
 #: crates/ui-egui/src/view_house.rs:1041
 msgid "House Colors…"
-msgstr ""
+msgstr "Kolory widoku…"
 
 #: crates/core/src/codes.rs:532
 msgid "How a utility or a country calculates a building's demand: the demand of one home, the factor for the number of homes, and the shared loads."
@@ -11481,7 +11481,7 @@ msgstr "Sposób wyświetlania schodów tego typu na rzutach. Widok może zastąp
 
 #: crates/ui-egui/src/graphics.rs:794
 msgid "How stairs show in this view on the level below them, their own and the level above: by each stair type's Floor Plan Display, or as this view says"
-msgstr ""
+msgstr "Jak schody są pokazane w tym widoku na poziomie poniżej, własnym i powyżej: zgodnie z ustawieniem Widok rzutu piętra każdego typu schodów albo z ustawieniem tego widoku"
 
 #: crates/ui-egui/src/properties.rs:4101
 msgid "How steep this flight is. On a ramp drawn along a line, type it in any of the three: the flight grows or shrinks to climb what it did"
@@ -12196,7 +12196,7 @@ msgstr "Zwiększa się o jeden przy każdym zapisie pliku, dzięki czemu projekt
 
 #: crates/ui-egui/src/properties.rs:6429
 msgid "It goes with its host: move the host, or change the instance in its family."
-msgstr ""
+msgstr "Porusza się wraz z gospodarzem: przesuń gospodarza albo zmień wystąpienie w jego rodzinie."
 
 #: crates/ui-rune/src/family/props/browser.rs:58
 #: crates/ui-rune/src/family/props.rs:378
@@ -12327,23 +12327,23 @@ msgstr "Połącz"
 #: crates/ui-egui/src/lib.rs:7780
 #: crates/ui-egui/src/shortcuts.rs:930
 msgid "Join Geometry"
-msgstr ""
+msgstr "Połącz geometrię"
 
 #: crates/ui-egui/src/editor/document.rs:1210
 msgid "Join Geometry (JO): pick a solid form, then another that cuts it where they overlap; Switch Join Order flips which cuts which, and Unjoin Geometry takes the join back"
-msgstr ""
+msgstr "Połącz geometrię (JO): wybierz bryłową formę, a następnie inną, która przecina ją w miejscu nakładania; Zmień kolejność połączenia odwraca, która przecina którą, a Cofnij połączenie geometrii usuwa połączenie"
 
 #: crates/ui-egui/src/lib.rs:7765
 msgid "Join Geometry (JO): pick a wall, a floor, a roof or a ceiling, then another it meets, which it cuts; Switch Join Order flips which cuts which, and Unjoin Geometry takes the join back"
-msgstr ""
+msgstr "Połącz geometrię (JO): wybierz ścianę, podłogę, dach lub sufit, a następnie spotykający się z nią element, który przecina; Zmień kolejność połączenia odwraca, która przecina którą, a Cofnij połączenie geometrii usuwa połączenie"
 
 #: crates/ui-egui/src/editor/cutting.rs:77
 msgid "Join Geometry: click the form to join, in the view or in the forms list. Esc cancels."
-msgstr ""
+msgstr "Połącz geometrię: kliknij formę do połączenia w widoku lub na liście form. Esc anuluje."
 
 #: crates/ui-egui/src/editor/cutting.rs:79
 msgid "Join Geometry: click the second solid form. Esc lets the first form go."
-msgstr ""
+msgstr "Połącz geometrię: kliknij drugą bryłową formę. Esc rezygnuje z pierwszej formy."
 
 #: crates/ui-egui/src/cowork.rs:702
 #: crates/ui-rune/src/ui/cowork.rs:156
@@ -12362,7 +12362,7 @@ msgstr "Połącz w polilinię (PJ): zaznaczone linie stykające się końcami zo
 
 #: crates/ui-egui/src/canvas.rs:4375
 msgid "Joined: {} cuts {}."
-msgstr ""
+msgstr "Połączono: {} przecina {}."
 
 #: crates/core/src/import.rs:2872
 msgid "Joining walls"
@@ -12437,7 +12437,7 @@ msgstr "Zachowaj projekt"
 
 #: crates/ui-egui/src/settings.rs:898
 msgid "Keep the tabs of the same project next to each other; new tabs open within their project's group"
-msgstr ""
+msgstr "Umieszczaj karty tego samego projektu obok siebie; nowe karty otwieraj w grupie projektu"
 
 #: crates/ui-egui/src/favorites.rs:114
 msgid "Kept for every project: add one to this project with a click."
@@ -12598,7 +12598,7 @@ msgstr "Etykieta"
 
 #: crates/ui-egui/src/editor/edit_label.rs:447
 msgid "Label Parameters"
-msgstr ""
+msgstr "Parametry etykiety"
 
 #: crates/ui-egui/src/lib.rs:8123
 #: crates/ui-egui/src/parameters.rs:1968
@@ -13288,16 +13288,16 @@ msgstr "Wczytaj rodzinę: rodzina zapisana jako plik .bimf (lub starszy plik .js
 
 #: crates/ui-egui/src/select_title_block.rs:75
 msgid "Load Family: a title block family saved as a .bimf file"
-msgstr ""
+msgstr "Wczytaj rodzinę: rodzina bloku tytułowego zapisana jako plik .bimf"
 
 #: crates/ui-egui/src/mep.rs:214
 #: crates/ui-rune/src/messages.rs:205
 msgid "Load IEC 60617 Symbols"
-msgstr ""
+msgstr "Wczytaj symbole IEC 60617"
 
 #: crates/ui-egui/src/mep.rs:212
 msgid "Load IEC 60617 Symbols: IEC 60617's plan symbols, as the Belgian AREI/RGIE prints them (Table 2.23), as families named in the project's language; loading them again changes nothing"
-msgstr ""
+msgstr "Wczytaj symbole IEC 60617: symbole rzutu IEC 60617, zgodne z belgijskimi przepisami AREI/RGIE (Tabela 2.23), jako rodziny nazwane w języku projektu; ponowne wczytanie niczego nie zmienia"
 
 #: crates/ui-egui/src/materials.rs:547
 msgid "Load Image…"
@@ -13387,7 +13387,7 @@ msgstr "Wczytaj do projektu: projekt przejmuje rodzinę w obecnym stanie, a okno
 
 #: crates/ui-egui/src/editor/exists.rs:393
 msgid "Load {} into which project?"
-msgstr ""
+msgstr "Wczytać {} do którego projektu?"
 
 #: crates/ui-egui/src/classification.rs:377
 #: crates/ui-egui/src/manage_links.rs:61
@@ -13418,7 +13418,7 @@ msgstr "Obciążenia i kombinacje"
 
 #: crates/ui-egui/src/select_title_block.rs:76
 msgid "Load…"
-msgstr ""
+msgstr "Wczytaj…"
 
 #: crates/core/src/places.rs:280
 msgid "Local grid"
@@ -13468,13 +13468,13 @@ msgstr "Linia położenia:"
 #: crates/ui-rune/src/discipline/framing_system.rs:195
 #: crates/ui-rune/src/discipline/framing_system.rs:248
 msgid "Location X"
-msgstr ""
+msgstr "Położenie X"
 
 #: crates/ui-rune/src/discipline/framing_system.rs:186
 #: crates/ui-rune/src/discipline/framing_system.rs:196
 #: crates/ui-rune/src/discipline/framing_system.rs:249
 msgid "Location Y"
-msgstr ""
+msgstr "Położenie Y"
 
 #: crates/ui-egui/src/properties.rs:2878
 #: crates/ui-rune/src/props/extras.rs:252
@@ -13839,7 +13839,7 @@ msgstr "Oznaczenie"
 #: crates/ui-rune/src/app/types.rs:237
 #: crates/ui-rune/src/ui/types.rs:96
 msgid "Mark a structural layer Framed before choosing a framing type."
-msgstr ""
+msgstr "Najpierw oznacz warstwę konstrukcyjną jako Szkieletową, zanim wybierzesz typ szkieletu."
 
 #: crates/ui-egui/src/panelsched.rs:99
 msgid "Mark as Space"
@@ -14273,7 +14273,7 @@ msgstr "Minimalna liczba opraw według zastosowania"
 
 #: crates/core/src/codes.rs:452
 msgid "Minimum area, width, height and natural light of rooms, by the kind of room its name shows; where the code measures a room's area and a wall shared by two separate units."
-msgstr ""
+msgstr "Minimalna powierzchnia, szerokość, wysokość i światło naturalne pomieszczeń zależnie od rodzaju wskazanego nazwą; oraz sposób pomiaru powierzchni pomieszczenia i ściany wspólnej dla dwóch odrębnych jednostek według przepisów."
 
 #: crates/ui-egui/src/steel.rs:97
 #: crates/ui-egui/src/steel.rs:441
@@ -15024,7 +15024,7 @@ msgstr "Światło dzienne"
 
 #: crates/ui-egui/src/view_house.rs:1036
 msgid "Navigation Triad"
-msgstr ""
+msgstr "Trójkąt nawigacji"
 
 #: crates/ui-egui/src/dock.rs:195
 msgid "Navigator"
@@ -15057,7 +15057,7 @@ msgstr "Wystąpienia zagnieżdżone"
 
 #: crates/ui-egui/src/properties.rs:6423
 msgid "Nested in"
-msgstr ""
+msgstr "Zagnieżdżone w"
 
 #: crates/ui-egui/src/editor/modify.rs:590
 #: crates/ui-rune/src/family/tools/edit.rs:227
@@ -15129,11 +15129,11 @@ msgstr "Nowy parametr"
 
 #: crates/ui-egui/src/editor/edit_label.rs:417
 msgid "New Parameter Name"
-msgstr ""
+msgstr "Nazwa nowego parametru"
 
 #: crates/ui-egui/src/editor/edit_label.rs:407
 msgid "New Parameter…"
-msgstr ""
+msgstr "Nowy parametr…"
 
 #: crates/ui-egui/src/fillpatterns.rs:608
 #: crates/ui-egui/src/linestyles.rs:261
@@ -15171,7 +15171,7 @@ msgstr "Nowy zestaw"
 
 #: crates/ui-egui/src/select_title_block.rs:54
 msgid "New Sheet"
-msgstr ""
+msgstr "Nowy arkusz"
 
 #: crates/ui-egui/src/linestyles.rs:221
 msgid "New Style"
@@ -15381,7 +15381,7 @@ msgstr "Brak mapy: ta wersja BIMCraft nie ma dostępu do sieci"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:255
 msgid "No members yet: Insert Member adds one."
-msgstr ""
+msgstr "Brak jeszcze elementów: Wstaw element dodaje jeden."
 
 #: crates/ui-egui/src/framing_ui.rs:875
 msgid "No members yet: its Framing Rule lays them once its contour is drawn and generate runs."
@@ -15393,7 +15393,7 @@ msgstr "Brak parametru `{}`. Utwórz go w Typach rodziny lub użyj jednego z: {}
 
 #: crates/ui-egui/src/editor/edit_label.rs:464
 msgid "No parameters yet: pick one on the left and add it with →."
-msgstr ""
+msgstr "Brak jeszcze parametrów: wybierz jeden po lewej i dodaj go przez →."
 
 #: crates/ui-egui/src/coordinates.rs:1024
 #: crates/ui-rune/src/discipline/mapsystem.rs:187
@@ -15444,7 +15444,7 @@ msgstr "Brak skryptów: kliknij Nowy skrypt, aby rozpocząć; agent może je nap
 
 #: crates/ui-egui/src/editor/edit_label.rs:329
 msgid "No shared parameters here: pick a dictionary's file."
-msgstr ""
+msgstr "Brak tutaj parametrów udostępnionych: wybierz plik słownika."
 
 #: crates/ui-egui/src/rebar_detail.rs:162
 #: crates/ui-egui/src/rebar_detail.rs:167
@@ -15454,7 +15454,7 @@ msgstr "Brak arkusza"
 
 #: crates/ui-egui/src/site/mod.rs:229
 msgid "No site location is set. Draw the area on the map, or type a box of degrees: the site is placed at its centre."
-msgstr ""
+msgstr "Nie ustawiono lokalizacji terenu. Narysuj obszar na mapie lub wpisz zakres stopni: teren zostanie umieszczony w jego środku."
 
 #: crates/ui-egui/src/codes.rs:1368
 msgid "No source given."
@@ -15758,7 +15758,7 @@ msgstr "Nie zapisano jeszcze za pomocą hasła."
 #: crates/core/src/codes/checks.rs:258
 #: crates/core/src/codes/checks.rs:303
 msgid "Not stated"
-msgstr ""
+msgstr "Nie określono"
 
 #: crates/ui-egui/src/properties.rs:5059
 msgid "Not used: a stair with a Monolithic Slab Thickness is one slab, with no treads, risers or stringers of their own"
@@ -16276,7 +16276,7 @@ msgstr "Wł.: element o wymiarach 1 × 1 na rysunku w skali 1:100 ma w modelu wy
 
 #: crates/ui-egui/src/editor/options.rs:115
 msgid "On: its sheets print the standard's folding marks. Off: none."
-msgstr ""
+msgstr "Wł.: arkusze drukują standardowe znaki składania. Wył.: brak."
 
 #: crates/ui-egui/src/framing_ui.rs:995
 msgid "One row per member; a blank key is left out."
@@ -16413,7 +16413,7 @@ msgstr "Otwórz zestawienie"
 
 #: crates/ui-egui/src/select_title_block.rs:44
 msgid "Open a sheet to put a title block on it"
-msgstr ""
+msgstr "Otwórz arkusz, aby umieścić na nim blok tytułowy"
 
 #: crates/ui-egui/src/templates.rs:502
 msgid "Open a view of the kind ({}) to make a template from it."
@@ -16568,7 +16568,7 @@ msgstr "Nazwa organizacji"
 #: crates/core/src/commands.rs:4003
 #: crates/ui-egui/src/view_house.rs:1016
 msgid "Orient to View"
-msgstr ""
+msgstr "Orientuj do widoku"
 
 #: crates/ui-egui/src/export/mod.rs:811
 #: crates/ui-egui/src/graphics.rs:733
@@ -17001,7 +17001,7 @@ msgstr "Parametry"
 
 #: crates/ui-egui/src/editor/edit_label.rs:384
 msgid "Parameters From"
-msgstr ""
+msgstr "Parametry z"
 
 #: crates/ui-egui/src/parameters.rs:741
 #: crates/ui-egui/src/parameters.rs:791
@@ -17033,7 +17033,7 @@ msgstr "Widok nadrzędny"
 
 #: crates/ui-egui/src/editor/edit_label.rs:474
 msgid "Part"
-msgstr ""
+msgstr "Część"
 
 #: crates/core/src/draw.rs:115
 msgid "Partial Ellipse"
@@ -17391,7 +17391,7 @@ msgstr "Wskaż ściany: linia graniczna na widocznej pod kursorem powierzchni wy
 
 #: crates/ui-egui/src/lib.rs:8461
 msgid "Pick a base and destination in this view. Move supports its annotations, straight-wall openings, unhosted components and model groups (along the view)."
-msgstr ""
+msgstr "Wybierz punkt podstawowy i docelowy w tym widoku. Przesunięcie obejmuje opisy, otwory w prostych ścianach, komponenty bez gospodarza i grupy modelowe (w kierunku widoku)."
 
 #: crates/ui-egui/src/editor/dimensions.rs:1504
 #: crates/ui-rune/src/family/dims/pick.rs:256
@@ -17669,11 +17669,11 @@ msgstr "Wybierz kategorię powyżej, aby zobaczyć jej parametry"
 
 #: crates/ui-egui/src/lib.rs:8626
 msgid "Pick one of a joined pair, to switch which cuts which."
-msgstr ""
+msgstr "Wybierz jeden z połączonych elementów, aby zmienić kolejność przecinania."
 
 #: crates/ui-egui/src/lib.rs:8630
 msgid "Pick one of a joined pair, to unjoin them."
-msgstr ""
+msgstr "Wybierz jeden z połączonych elementów, aby je rozłączyć."
 
 #: crates/ui-egui/src/sketch.rs:1924
 msgid "Pick sketch lines (a box picks several); drag a picked line's end over its plane to move it; Shift and the middle button orbit; Delete removes them. Finish Edit Mode when every loop is closed."
@@ -17689,31 +17689,31 @@ msgstr "Wskaż pliki tekstowe lub obrazy albo upuść je tutaj"
 
 #: crates/ui-egui/src/settings.rs:890
 msgid "Pick the colours assigned in order to the open projects' and families' tabs"
-msgstr ""
+msgstr "Wybierz kolory przypisywane kolejno kartom otwartych projektów i rodzin"
 
 #: crates/ui-egui/src/lib.rs:8616
 msgid "Pick the component that no longer cuts the wall. Esc picks another wall."
-msgstr ""
+msgstr "Wybierz komponent, który przestał przecinać ścianę. Esc wybiera inną ścianę."
 
 #: crates/ui-egui/src/lib.rs:8610
 msgid "Pick the component to remove its cut. Esc picks another element."
-msgstr ""
+msgstr "Wybierz komponent, aby usunąć jego wycięcie. Esc wybiera inny element."
 
 #: crates/ui-egui/src/lib.rs:8607
 msgid "Pick the component whose voids cut the element. Esc picks another element."
-msgstr ""
+msgstr "Wybierz komponent, którego pustki przecinają element. Esc wybiera inny element."
 
 #: crates/ui-egui/src/lib.rs:8613
 msgid "Pick the component whose voids cut the wall. Esc picks another wall."
-msgstr ""
+msgstr "Wybierz komponent, którego pustki przecinają ścianę. Esc wybiera inną ścianę."
 
 #: crates/ui-egui/src/lib.rs:8604
 msgid "Pick the element to cut: a wall, floor, roof, ceiling or component."
-msgstr ""
+msgstr "Wybierz element do przecięcia: ścianę, podłogę, dach, sufit lub komponent."
 
 #: crates/ui-egui/src/lib.rs:8605
 msgid "Pick the element to uncut."
-msgstr ""
+msgstr "Wybierz element, z którego usunąć wycięcie."
 
 #: crates/ui-egui/src/lib.rs:8593
 msgid "Pick the element's highlighted edge to move and turn onto the reference."
@@ -17733,11 +17733,11 @@ msgstr "Wskaż pierwszą linię szkicu po stronie, która ma pozostać."
 
 #: crates/ui-egui/src/lib.rs:8620
 msgid "Pick the first to join: a wall or a ceiling. Tab steps through what is under the cursor."
-msgstr ""
+msgstr "Wybierz pierwszy element do połączenia: ścianę lub sufit. Tab przechodzi przez elementy pod kursorem."
 
 #: crates/ui-egui/src/lib.rs:8621
 msgid "Pick the first to join: a wall, a floor or a roof. Tab steps through what is under the cursor."
-msgstr ""
+msgstr "Wybierz pierwszy element do połączenia: ścianę, podłogę lub dach. Tab przechodzi przez elementy pod kursorem."
 
 #: crates/ui-egui/src/lib.rs:8594
 msgid "Pick the first wall or line, on the part to keep."
@@ -17765,15 +17765,15 @@ msgstr "Wskaż następne odniesienie lub punkt końcowy."
 
 #: crates/ui-egui/src/lib.rs:8632
 msgid "Pick the one it is joined to: neither cuts the other from then on. Esc picks another."
-msgstr ""
+msgstr "Wybierz element, z którym jest połączony: od tego momentu żaden nie przecina drugiego. Esc wybiera kolejny."
 
 #: crates/ui-egui/src/lib.rs:8628
 msgid "Pick the one it is joined to: the one that was cut cuts the other. Esc picks another."
-msgstr ""
+msgstr "Wybierz element, z którym jest połączony: wcześniej przecinany element będzie przecinać drugi. Esc wybiera kolejny."
 
 #: crates/ui-egui/src/lib.rs:8624
 msgid "Pick the one it meets, which it cuts; Tab steps through what is there. Esc picks another first."
-msgstr ""
+msgstr "Wybierz element, z którym się styka i który przecina; Tab przechodzi przez dostępne elementy. Esc wybiera kolejny pierwszy element."
 
 #: crates/ui-egui/src/editor/sketch.rs:1807
 msgid "Pick the second line, on the part to keep."
@@ -18018,7 +18018,7 @@ msgstr "Umieść siatkę osi"
 
 #: crates/ui-egui/src/groups.rs:389
 msgid "Place Group"
-msgstr ""
+msgstr "Umieść grupę"
 
 #: crates/ui-egui/src/mep.rs:106
 msgid "Place Inspection Box"
@@ -18965,7 +18965,7 @@ msgstr "Dostawca i model"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:266
 msgid "Prune members not listed"
-msgstr ""
+msgstr "Usuń elementy nieujęte na liście"
 
 #: crates/core/src/commands.rs:348
 #: crates/ui-egui/src/publisher.rs:468
@@ -19840,7 +19840,7 @@ msgstr "Usuń malowanie: usuń farbę z powierzchni wskazanej w widoku 3D"
 #: crates/ui-egui/src/editor/edit_label.rs:222
 #: crates/ui-egui/src/editor/edit_label.rs:223
 msgid "Remove Parameter from Label"
-msgstr ""
+msgstr "Usuń parametr z etykiety"
 
 #: crates/ui-egui/src/editor/document.rs:1276
 #: crates/ui-rune/src/messages.rs:303
@@ -20481,7 +20481,7 @@ msgstr "Rola"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:293
 msgid "Role of row {}"
-msgstr ""
+msgstr "Rola wiersza {}"
 
 #: crates/ui-egui/src/framing_ui.rs:393
 msgid "Role:"
@@ -20913,7 +20913,7 @@ msgstr "Projekt przykładowy"
 #: crates/ui-egui/src/editor/edit_label.rs:455
 #: crates/ui-egui/src/editor/edit_label.rs:482
 msgid "Sample Value"
-msgstr ""
+msgstr "Wartość przykładowa"
 
 #: crates/ui-rune/src/ui/start.rs:128
 msgid "Sample house"
@@ -21536,7 +21536,7 @@ msgstr "Zaznacz poprzednie"
 
 #: crates/ui-egui/src/properties.rs:4917
 msgid "Select Title Block…"
-msgstr ""
+msgstr "Wybierz blok tytułowy…"
 
 #: crates/ui-egui/src/reinforce.rs:421
 #: crates/ui-rune/src/discipline/reinforce.rs:248
@@ -21553,11 +21553,11 @@ msgstr "Wybierz dach utworzony z obrysu."
 
 #: crates/ui-rune/src/discipline/framing_members.rs:67
 msgid "Select a framing system, a framing member, a wall, a floor or a roof first."
-msgstr ""
+msgstr "Najpierw wybierz system szkieletowy, element szkieletowy, ścianę, podłogę lub dach."
 
 #: crates/ui-rune/src/discipline/framing_system.rs:63
 msgid "Select a framing system, a wall, a floor or a roof first."
-msgstr ""
+msgstr "Najpierw wybierz system szkieletowy, ścianę, podłogę lub dach."
 
 #: crates/ui-egui/src/lib.rs:6389
 msgid "Select a mass first."
@@ -21652,7 +21652,7 @@ msgstr "Najpierw wybierz jedne schody, aby edytować ich typ."
 
 #: crates/ui-egui/src/editor/edit_label.rs:312
 msgid "Select parameters to add to the label."
-msgstr ""
+msgstr "Wybierz parametry do dodania do etykiety."
 
 #: crates/ui-rune/src/family/dialogs/selection.rs:43
 msgid "Select something to filter."
@@ -21693,7 +21693,7 @@ msgstr "Najpierw wybierz zbrojone belki, kolumny, stopy fundamentowe lub podłog
 
 #: crates/ui-egui/src/properties.rs:4921
 msgid "Select the title block: its own parameters and Edit Family"
-msgstr ""
+msgstr "Wybierz blok tytułowy: jego własne parametry i Edytuj rodzinę"
 
 #: crates/ui-egui/src/structure.rs:224
 #: crates/ui-rune/src/app/actions.rs:104
@@ -21708,7 +21708,7 @@ msgstr "Najpierw wybierz ściany, podłogi lub dachy, z których chcesz usunąć
 
 #: crates/ui-egui/src/select_title_block.rs:57
 msgid "Select titleblocks:"
-msgstr ""
+msgstr "Wybierz bloki tytułowe:"
 
 #: crates/ui-egui/src/orbit/tools3d.rs:247
 msgid "Select what to change first."
@@ -21956,7 +21956,7 @@ msgstr "Rodzina współdzielona jest już wczytana"
 
 #: crates/ui-egui/src/properties.rs:6405
 msgid "Shared Nested Instance"
-msgstr ""
+msgstr "Udostępnione zagnieżdżone wystąpienie"
 
 #: crates/core/src/schedule.rs:260
 msgid "Shared North"
@@ -22006,7 +22006,7 @@ msgstr "Kompozycja arkusza"
 
 #: crates/core/src/family/title_block.rs:22
 msgid "Sheet Height"
-msgstr ""
+msgstr "Wysokość arkusza"
 
 #: crates/core/src/schedule.rs:135
 msgid "Sheet List"
@@ -22024,15 +22024,15 @@ msgstr "Numer arkusza"
 
 #: crates/core/src/family/title_block.rs:24
 msgid "Sheet Right"
-msgstr ""
+msgstr "Prawa krawędź arkusza"
 
 #: crates/core/src/family/title_block.rs:26
 msgid "Sheet Top"
-msgstr ""
+msgstr "Górna krawędź arkusza"
 
 #: crates/core/src/family/title_block.rs:20
 msgid "Sheet Width"
-msgstr ""
+msgstr "Szerokość arkusza"
 
 #: crates/core/src/title_starters.rs:68
 msgid "Sheet no."
@@ -23642,19 +23642,19 @@ msgstr "Złącze przełącznika: określa, czym steruje przełącznik"
 #: crates/ui-egui/src/lib.rs:7781
 #: crates/ui-egui/src/shortcuts.rs:931
 msgid "Switch Join Order"
-msgstr ""
+msgstr "Zmień kolejność połączenia"
 
 #: crates/ui-egui/src/editor/cutting.rs:86
 msgid "Switch Join Order: click one of two joined forms, in the view or in the forms list. Esc cancels."
-msgstr ""
+msgstr "Zmień kolejność połączenia: kliknij jedną z dwóch połączonych form w widoku lub na liście form. Esc anuluje."
 
 #: crates/ui-egui/src/editor/cutting.rs:88
 msgid "Switch Join Order: click the form it is joined to. Esc lets the first form go."
-msgstr ""
+msgstr "Zmień kolejność połączenia: kliknij formę, z którą jest połączona. Esc rezygnuje z pierwszej formy."
 
 #: crates/ui-egui/src/canvas.rs:4376
 msgid "Switched: {} now cuts {}."
-msgstr ""
+msgstr "Zmieniono: {} teraz przecina {}."
 
 #: crates/ui-egui/src/editor.rs:1388
 #: crates/ui-rune/src/messages.rs:357
@@ -23671,7 +23671,7 @@ msgstr "Symbol"
 
 #: crates/ui-egui/src/editor.rs:1722
 msgid "Symbol Align"
-msgstr ""
+msgstr "Wyrównanie symbolu"
 
 #: crates/ui-egui/src/editor.rs:1638
 msgid "Symbol Centre X"
@@ -23704,7 +23704,7 @@ msgstr "Promień symbolu"
 
 #: crates/ui-egui/src/editor.rs:1656
 msgid "Symbol Rotation"
-msgstr ""
+msgstr "Obrót symbolu"
 
 #: crates/ui-egui/src/leveltypes.rs:219
 #: crates/ui-egui/src/leveltypes.rs:366
@@ -23726,7 +23726,7 @@ msgstr "Koniec symbolu"
 
 #: crates/ui-egui/src/editor.rs:1731
 msgid "Symbol Vertical Align"
-msgstr ""
+msgstr "Pionowe wyrównanie symbolu"
 
 #: crates/ui-egui/src/editor.rs:1803
 msgid "Symbol Visibility Settings"
@@ -23837,7 +23837,7 @@ msgstr "GÓRA"
 
 #: crates/ui-egui/src/settings.rs:889
 msgid "Tab Colors…"
-msgstr ""
+msgstr "Kolory kart…"
 
 #: crates/ui-egui/src/editor/document.rs:1007
 msgid "Tab Windows"
@@ -23858,7 +23858,7 @@ msgstr "Karta z {}"
 
 #: crates/ui-egui/src/tabcolors.rs:120
 msgid "Tab {} Color"
-msgstr ""
+msgstr "Kolor karty {}"
 
 #: crates/ui-egui/src/chain.rs:83
 msgid "Tab: select the chain, Shift+Tab: previous"
@@ -23882,7 +23882,7 @@ msgstr "Tabele"
 
 #: crates/ui-egui/src/settings.rs:879
 msgid "Tabs"
-msgstr ""
+msgstr "Karty"
 
 #: crates/ui-egui/src/lang.rs:35
 #: crates/ui-rune/src/messages.rs:358
@@ -24148,7 +24148,7 @@ msgstr "Kolor tekstu"
 
 #: crates/ui-egui/src/notes.rs:779
 msgid "Text type `{}`"
-msgstr ""
+msgstr "Typ tekstu `{}`"
 
 #: crates/ui-egui/src/lib.rs:8153
 msgid "Text:"
@@ -24226,7 +24226,7 @@ msgstr "To nie jest już zaznaczone"
 
 #: crates/ui-egui/src/editor/cutting.rs:162
 msgid "That is the first form: pick another one."
-msgstr ""
+msgstr "To jest pierwsza forma: wybierz inną."
 
 #: crates/ui-egui/src/editor/modify.rs:1026
 #: crates/ui-egui/src/editor/views.rs:2631
@@ -24295,7 +24295,7 @@ msgstr "Tego symbolu już nie ma."
 
 #: crates/ui-egui/src/canvas.rs:8186
 msgid "That would close a loop of joins, each cutting the next: {}. Join these two the other way round, or unjoin one of the loop first."
-msgstr ""
+msgstr "To zamknęłoby pętlę połączeń, w której każde przecina następne: {}. Połącz te dwa elementy w odwrotnej kolejności albo najpierw rozłącz jedno połączenie pętli."
 
 #: crates/ui-egui/src/settings.rs:925
 msgid "The 3D view is drawn on the processor: {}"
@@ -24486,35 +24486,35 @@ msgstr "Nie można odczytać kodu"
 
 #: crates/ui-egui/src/codes.rs:1279
 msgid "The code states no method; the project measures each wall as it is set."
-msgstr ""
+msgstr "Przepisy nie określają metody; projekt mierzy każdą ścianę zgodnie z jej ustawieniem."
 
 #: crates/ui-egui/src/codes.rs:1281
 msgid "The code states no method; the project's Room Area Computation holds."
-msgstr ""
+msgstr "Przepisy nie określają metody; obowiązuje ustawienie Obliczanie powierzchni pomieszczeń projektu."
 
 #: crates/ui-egui/src/view_house.rs:1079
 msgid "The colours of the view house in the corner of the 3D views."
-msgstr ""
+msgstr "Kolory widoku są umieszczane w rogu widoków 3D."
 
 #: crates/ui-egui/src/canvas.rs:8211
 msgid "The component cuts this wall already."
-msgstr ""
+msgstr "Komponent już przecina tę ścianę."
 
 #: crates/ui-egui/src/canvas.rs:8213
 msgid "The component doesn't cut this wall: there is nothing to uncut."
-msgstr ""
+msgstr "Komponent nie przecina tej ściany: nie ma wycięcia do usunięcia."
 
 #: crates/ui-egui/src/canvas.rs:8209
 msgid "The component stands on a face of this wall and cuts it already."
-msgstr ""
+msgstr "Komponent znajduje się na powierzchni tej ściany i już ją przecina."
 
 #: crates/ui-egui/src/canvas.rs:8207
 msgid "The component's voids don't reach the wall. Move it so they pass into the wall, then cut."
-msgstr ""
+msgstr "Pustki komponentu nie sięgają ściany. Przesuń go tak, aby przenikał ścianę, a następnie wykonaj wycięcie."
 
 #: crates/ui-rune/src/app/framing.rs:155
 msgid "The contour was cancelled."
-msgstr ""
+msgstr "Kontur został anulowany."
 
 #: crates/ui-egui/src/control.rs:404
 msgid "The control port, through which an agent works on this project (bimcraft-cli mcp --connect): whether it is open, how many agents are connected, and whether they may only read. Click for File > Settings > Agents"
@@ -24615,7 +24615,7 @@ msgstr "Dokument rodziny został zamknięty przed zakończeniem wczytywania: nic
 
 #: crates/ui-egui/src/editor/edit_label.rs:167
 msgid "The family has a parameter named {} already, which isn't this shared one."
-msgstr ""
+msgstr "Rodzina ma już parametr o nazwie {}, który nie jest tym parametrem udostępnionym."
 
 #: crates/ui-egui/src/adaptive_editor.rs:741
 #: crates/ui-egui/src/editor/edit_label.rs:267
@@ -24637,7 +24637,7 @@ msgstr "Rodzina zawiera niezapisane zmiany. Jeśli ją zamkniesz bez wczytania, 
 
 #: crates/ui-egui/src/editor/edit_label.rs:327
 msgid "The family has no parameters yet: make one with New Parameter."
-msgstr ""
+msgstr "Rodzina nie ma jeszcze parametrów: utwórz jeden za pomocą Nowego parametru."
 
 #: crates/ui-egui/src/editor/handle_params.rs:262
 #: crates/ui-egui/src/editor/handle_params.rs:341
@@ -24694,7 +24694,7 @@ msgstr "Pliki dołączone do tej wiadomości nie są takimi, które asystent prz
 
 #: crates/ui-egui/src/editor/cutting.rs:159
 msgid "The first form is gone: pick it again."
-msgstr ""
+msgstr "Pierwsza forma zniknęła: wybierz ją ponownie."
 
 #: crates/ui-egui/src/cowork.rs:455
 msgid "The first guest hosts the session; the others move there"
@@ -24718,7 +24718,7 @@ msgstr "Rzut stopy prostopadłej z ostatniego punktu na ścianę lub siatkę"
 
 #: crates/ui-egui/src/editor/cutting.rs:197
 msgid "The forms changed while they were cut: nothing was done."
-msgstr ""
+msgstr "Formy zmieniły się podczas wycinania: nie wykonano żadnej operacji."
 
 #: crates/ui-egui/src/properties.rs:5480
 msgid "The framing members stand in this structure layer: one layer at most"
@@ -24726,7 +24726,7 @@ msgstr "Elementy konstrukcyjne znajdują się w tej warstwie konstrukcyjnej: naj
 
 #: crates/ui-rune/src/app/framing.rs:78
 msgid "The framing system was not made."
-msgstr ""
+msgstr "System szkieletowy nie został utworzony."
 
 #: crates/ui-egui/src/orbit.rs:481
 msgid "The graphics card couldn't draw the 3D view ({}): it is drawn on the processor"
@@ -24734,7 +24734,7 @@ msgstr "Karta graficzna nie mogła wyrenderować widoku 3D ({}): widok zostanie 
 
 #: crates/ui-egui/src/orbit.rs:478
 msgid "The graphics card stopped responding: restart BIMCraft to draw the 3D view again"
-msgstr ""
+msgstr "Karta graficzna przestała odpowiadać: uruchom ponownie BIMCraft, aby ponownie narysować widok 3D"
 
 #: crates/ui-egui/src/settings.rs:798
 msgid "The ground of the ribbon, the palettes, the bars and the dialogs; their bands and buttons are a step off it"
@@ -24750,7 +24750,7 @@ msgstr "Krój pisma interfejsu jest przyciemniany lub rozjaśniany, jeśli kontr
 
 #: crates/ui-egui/src/editor/cutting.rs:211
 msgid "The join of forms {} and {} is switched."
-msgstr ""
+msgstr "Zmieniono kolejność połączenia form {} i {}."
 
 #: crates/ui-egui/src/cowork/chat.rs:325
 msgid "The key stays on this computer: the request is made from here. The answer holds for this session; File > Settings > Co-Work keeps a standing one."
@@ -24866,7 +24866,7 @@ msgstr "Wartości w standardzie (marginesy, zagięcia, pisaki) pochodzą z wkła
 
 #: crates/ui-egui/src/canvas.rs:8191
 msgid "The one to cut is joined to {} that cut it already, the most there may be. Unjoin one of them first."
-msgstr ""
+msgstr "Element do przecięcia jest połączony z {}, który już go przecina — osiągnięto maksymalną liczbę. Najpierw rozłącz jeden z nich."
 
 #: crates/ui-egui/src/site/shell.rs:51
 msgid "The outer walls, floors and roof of {} buildings."
@@ -24993,7 +24993,7 @@ msgstr "Projekt korzysta z typu określonego w standardzie technicznym: zmień s
 
 #: crates/ui-egui/src/codes.rs:1287
 msgid "The project and the code both measure room areas at {}."
-msgstr ""
+msgstr "Projekt i przepisy mierzą powierzchnie pomieszczeń w {}."
 
 #: crates/ui-egui/src/fillpatterns.rs:217
 #: crates/ui-egui/src/linestyles.rs:87
@@ -25043,7 +25043,7 @@ msgstr "Projekt nie zawiera wzorów wypełnienia."
 
 #: crates/ui-rune/src/discipline/frame_rule.rs:19
 msgid "The project has no framing rule yet: Frame makes one."
-msgstr ""
+msgstr "Projekt nie ma jeszcze reguły szkieletowania: polecenie Szkielety utworzy ją."
 
 #: crates/ui-egui/src/coordinates.rs:811
 msgid "The project has no linked model or CAD drawing."
@@ -25051,7 +25051,7 @@ msgstr "Projekt nie zawiera połączonego modelu ani rysunku CAD."
 
 #: crates/ui-egui/src/editor/edit_label.rs:328
 msgid "The project has no parameters: make them in Manage > Project Parameters."
-msgstr ""
+msgstr "Projekt nie ma parametrów: utwórz je w Zarządzaj > Parametry projektu."
 
 #: crates/ui-egui/src/phasing.rs:228
 msgid "The project has no phase filter that shows this: make one in Manage > Phasing"
@@ -25075,15 +25075,15 @@ msgstr "Projekt ma tylko jedną fazę: renowacja wymaga fazy dla istniejących e
 
 #: crates/ui-egui/src/codes.rs:1292
 msgid "The project measures each wall as it is set: {} at the wall finish, {} at the wall centre line; this code measures rooms at {}."
-msgstr ""
+msgstr "Projekt mierzy każdą ścianę zgodnie z jej ustawieniem: {} na powierzchni wykończenia, {} na osi ściany; przepisy mierzą pomieszczenia w {}."
 
 #: crates/ui-egui/src/codes.rs:1285
 msgid "The project measures each wall as it is set; every wall agrees with the code."
-msgstr ""
+msgstr "Projekt mierzy każdą ścianę zgodnie z jej ustawieniem; wszystkie ściany są zgodne z przepisami."
 
 #: crates/ui-egui/src/codes.rs:1301
 msgid "The project measures room areas at {}; this code at {}."
-msgstr ""
+msgstr "Projekt mierzy powierzchnie pomieszczeń w {}; przepisy w {}."
 
 #: crates/ui-egui/src/ribbon.rs:247
 msgid "The project scale leaves this panel out"
@@ -25108,7 +25108,7 @@ msgstr "Projekt {} nie będzie już znajdować swojego indeksu."
 
 #: crates/ui-egui/src/site/mod.rs:106
 msgid "The project's site has no place on Earth yet: give it a map system and its latitude and longitude in Manage > Project Location > Location first."
-msgstr ""
+msgstr "Teren projektu nie ma jeszcze lokalizacji na Ziemi: najpierw ustaw układ mapy oraz szerokość i długość geograficzną w Zarządzaj > Lokalizacja projektu > Lokalizacja."
 
 #: crates/ui-rune/src/discipline/standards.rs:54
 msgid "The project's standard"
@@ -25207,7 +25207,7 @@ msgstr "Okna są zbyt małe w stosunku do powierzchni podłogi. Dodaj okno lub u
 
 #: crates/ui-rune/src/discipline/frame_rule.rs:43
 msgid "The rule picked stays for this window's Frame."
-msgstr ""
+msgstr "Wybrana reguła będzie używana przez polecenie Szkielety w tym oknie."
 
 #: crates/ui-egui/src/codes.rs:490
 msgid "The rule:"
@@ -25267,11 +25267,11 @@ msgstr "Zagnieżdżona rodzina współdzielona {} już jest wczytana do projektu
 
 #: crates/ui-egui/src/codes.rs:1314
 msgid "The shared-wall rule is the standard's convention until dwellings are modelled; the per-wall measurement is a separate setting."
-msgstr ""
+msgstr "Reguła ściany wspólnej jest konwencją normy do momentu modelowania mieszkań; pomiar dla każdej ściany jest osobnym ustawieniem."
 
 #: crates/ui-egui/src/site/mod.rs:284
 msgid "The site location will be set to {}, {}, EPSG:{}, in the same undo step as the buildings."
-msgstr ""
+msgstr "Lokalizacja terenu zostanie ustawiona na {}, {}, EPSG:{}, w tej samej operacji coflania co budynki."
 
 #: crates/ui-egui/src/sketch.rs:692
 #: crates/ui-rune/src/family/sketch/finish.rs:48
@@ -25309,7 +25309,7 @@ msgstr "Stopnie są zbyt krótkie, aby wygodnie po nich chodzić. Zwiększ ich g
 
 #: crates/ui-rune/src/discipline/framing_system.rs:172
 msgid "The system needs a name."
-msgstr ""
+msgstr "System musi mieć nazwę."
 
 #: crates/ui-egui/src/settings.rs:856
 msgid "The system's own title bar and frame, rather than the window's: the app bar then sits under it"
@@ -25504,7 +25504,7 @@ msgstr "Skrypt o nazwie {} już istnieje."
 
 #: crates/ui-egui/src/notes.rs:748
 msgid "There is a text type `{}` already"
-msgstr ""
+msgstr "Typ tekstu `{}` już istnieje"
 
 #: crates/ui-rune/src/discipline/pyaddins.rs:161
 #: crates/ui-rune/src/discipline/pyaddins.rs:304
@@ -25605,15 +25605,15 @@ msgstr "Te pomieszczenia mają przypisane podłogi lub sufity. Czy również je 
 
 #: crates/ui-egui/src/canvas.rs:8179
 msgid "These two are joined already. Switch Join Order changes which cuts which."
-msgstr ""
+msgstr "Te dwa elementy są już połączone. Zmień kolejność połączenia, aby zmienić, który przecina drugi."
 
 #: crates/ui-egui/src/canvas.rs:8181
 msgid "These two aren't joined."
-msgstr ""
+msgstr "Te dwa elementy nie są połączone."
 
 #: crates/ui-egui/src/canvas.rs:8177
 msgid "These two don't meet. Move one so they overlap or share a face, then join them."
-msgstr ""
+msgstr "Te dwa elementy się nie stykają. Przesuń jeden tak, aby nakładały się lub miały wspólną powierzchnię, a następnie połącz."
 
 #: crates/ui-egui/src/parameters.rs:1204
 msgid "They become project parameters and keep their GUIDs."
@@ -26020,7 +26020,7 @@ msgstr "Drewniany szkielet ściany"
 
 #: crates/ui-egui/src/settings.rs:883
 msgid "Tint the tabs of open projects and families with up to 10 colours, assigned in the order they were opened"
-msgstr ""
+msgstr "Zabarwij karty otwartych projektów i rodzin maksymalnie 10 kolorami, przypisywanymi kolejno zgodnie z ich otwarciem"
 
 #: crates/core/src/schedule.rs:766
 #: crates/core/src/title_starters.rs:36
@@ -26041,7 +26041,7 @@ msgstr "Tabliczka rysunkowa"
 
 #: crates/ui-egui/src/lib.rs:6841
 msgid "Title Block (TB): put a title block family on this sheet, in place of the one it has, or none"
-msgstr ""
+msgstr "Blok tytułowy (TB): umieść rodzinę bloku tytułowego na tym arkuszu zamiast obecnej albo usuń ją"
 
 #: crates/core/src/shortcuts.rs:80
 #: crates/ui-egui/src/editor.rs:1401
@@ -26651,7 +26651,7 @@ msgstr "Wpisz notatkę: Shift+Enter wstawia podział wiersza, a Enter lub klikni
 
 #: crates/ui-egui/src/editor/writing.rs:195
 msgid "Type the text: Shift+Enter breaks the line, Enter or a click outside it finishes."
-msgstr ""
+msgstr "Wpisz tekst: Shift+Enter dzieli wiersz, Enter lub kliknięcie poza obszarem kończy edycję."
 
 #: crates/ui-egui/src/assistant.rs:592
 msgid "Type to narrow the model list"
@@ -26724,15 +26724,15 @@ msgstr "Wysokość niepołączona"
 #: crates/ui-egui/src/lib.rs:7758
 #: crates/ui-egui/src/shortcuts.rs:929
 msgid "Uncut Geometry"
-msgstr ""
+msgstr "Cofnij wycięcie geometrii"
 
 #: crates/ui-egui/src/editor/cutting.rs:75
 msgid "Uncut Geometry: click the form that cuts it, or a void's row in the forms list. Esc lets the first form go."
-msgstr ""
+msgstr "Cofnij wycięcie geometrii: kliknij przecinającą formę lub wiersz pustki na liście form. Esc rezygnuje z pierwszej formy."
 
 #: crates/ui-egui/src/editor/cutting.rs:73
 msgid "Uncut Geometry: click the form that is cut, in the view or in the forms list. Esc cancels."
-msgstr ""
+msgstr "Cofnij wycięcie geometrii: kliknij przecinaną formę w widoku lub na liście form. Esc anuluje."
 
 #: crates/core/src/commands.rs:2110
 #: crates/ui-egui/src/underlay.rs:290
@@ -26890,19 +26890,19 @@ msgstr "Format jednostek"
 #: crates/ui-egui/src/lib.rs:7782
 #: crates/ui-egui/src/shortcuts.rs:932
 msgid "Unjoin Geometry"
-msgstr ""
+msgstr "Cofnij połączenie geometrii"
 
 #: crates/ui-egui/src/editor/cutting.rs:82
 msgid "Unjoin Geometry: click one of two joined forms, in the view or in the forms list. Esc cancels."
-msgstr ""
+msgstr "Cofnij połączenie geometrii: kliknij jedną z dwóch połączonych form w widoku lub na liście form. Esc anuluje."
 
 #: crates/ui-egui/src/editor/cutting.rs:84
 msgid "Unjoin Geometry: click the form it is joined to. Esc lets the first form go."
-msgstr ""
+msgstr "Cofnij połączenie geometrii: kliknij formę, z którą jest połączona. Esc rezygnuje z pierwszej formy."
 
 #: crates/ui-egui/src/canvas.rs:4377
 msgid "Unjoined: {} and {}."
-msgstr ""
+msgstr "Rozłączono: {} i {}."
 
 #: crates/ui-egui/src/shortcuts.rs:2073
 #: crates/ui-egui/src/shortcuts.rs:2129
@@ -27093,7 +27093,7 @@ msgstr "Użyj narysowanych kształtów detali w tym widoku; polecenia Wybierz li
 
 #: crates/ui-egui/src/codes.rs:1307
 msgid "Use the Code's Measurement"
-msgstr ""
+msgstr "Użyj pomiaru zgodnego z przepisami"
 
 #: crates/ui-egui/src/editor/exists.rs:583
 msgid "Use the project's version"
@@ -27274,7 +27274,7 @@ msgstr "Filtry widoków"
 
 #: crates/ui-egui/src/view_house.rs:1036
 msgid "View House"
-msgstr ""
+msgstr "Widok z domu"
 
 #: crates/ui-egui/src/camera.rs:65
 #: crates/ui-egui/src/properties.rs:4954
@@ -27872,7 +27872,7 @@ msgstr "Z czego zbudowane są schody, ich wymiary oraz reguły, według których
 
 #: crates/ui-rune/src/discipline/framing_system.rs:231
 msgid "What the system frames, the rule it is made to and its numbers. A manual system draws its own contour."
-msgstr ""
+msgstr "Co system szkieletuje, jego regułę i wartości liczbowe. System ręczny rysuje własny kontur."
 
 #: crates/ui-egui/src/settings.rs:805
 msgid "What the views are drawn on; the drawing's lines turn light on a dark one and dark on a light one"
@@ -27963,7 +27963,7 @@ msgstr "Położenie w świecie zgodne ze współrzędnymi współdzielonymi: oba
 
 #: crates/ui-egui/src/editor/options.rs:117
 msgid "Where its sheet's views are placed."
-msgstr ""
+msgstr "Gdzie rozmieszczono widoki arkusza."
 
 #: crates/ui-egui/src/railingtype.rs:407
 msgid "Where landings start, turn and end"
@@ -28000,7 +28000,7 @@ msgstr "Które obwody wymagają wyłącznika różnicowoprądowego (RCD) o wysok
 
 #: crates/ui-rune/src/discipline/frame_rule.rs:31
 msgid "Which framing rule the selected walls, floors and roofs are framed to."
-msgstr ""
+msgstr "Według której reguły szkieletowania będą obrabiane zaznaczone ściany, podłogi i dachy."
 
 #: crates/ui-egui/src/cowork.rs:673
 msgid "Whoever has a key of their own always uses it. Off, one who has none uses a key a guest lends"
@@ -28712,7 +28712,7 @@ msgstr "`{}` nie jest kątem"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:134
 msgid "`{}` row {}: {} is not a length"
-msgstr ""
+msgstr "Wiersz `{}` {}: {} nie jest długością"
 
 #: crates/ui-egui/src/framing_ui.rs:1157
 msgid "`{}`: `{}` is not a framing role"
@@ -28724,15 +28724,15 @@ msgstr "`{}`: `{}` jest wymagane"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:159
 msgid "`{}`: density is kg/m³"
-msgstr ""
+msgstr "`{}`: gęstość podawana jest w kg/m³"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:142
 msgid "`{}`: plies is a whole number from 1 to 8"
-msgstr ""
+msgstr "`{}`: liczba warstw musi być liczbą całkowitą od 1 do 8"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:146
 msgid "`{}`: width and depth are lengths above zero"
-msgstr ""
+msgstr "`{}`: szerokość i głębokość muszą być długościami większymi od zera"
 
 #: crates/ui-egui/src/background.rs:221
 msgid "a background is a 3D view's: open one from the Project Browser"
@@ -28895,7 +28895,7 @@ msgstr "przez"
 
 #: crates/ui-egui/src/codes.rs:1299
 msgid "by wall"
-msgstr ""
+msgstr "według ściany"
 
 #: crates/ui-egui/src/lib.rs:6646
 msgid "callout: `{}` is not a scale from 1 to 50"
@@ -29624,12 +29624,12 @@ msgstr "edytor systemowy dla Pythona, w przeciwnym razie edytor tekstu"
 #: crates/ui-egui/src/codes.rs:1272
 #: crates/ui-egui/src/codes.rs:1297
 msgid "the wall centre lines"
-msgstr ""
+msgstr "osie ścian"
 
 #: crates/ui-egui/src/codes.rs:1273
 #: crates/ui-egui/src/codes.rs:1298
 msgid "the wall finish"
-msgstr ""
+msgstr "powierzchnia wykończenia ściany"
 
 #: crates/ui-egui/src/editor/dimensions.rs:1167
 #: crates/ui-rune/src/family/dims/edit.rs:459
@@ -29693,7 +29693,7 @@ msgstr "użyto {}×"
 
 #: crates/ui-egui/src/tabcolors.rs:128
 msgid "value"
-msgstr ""
+msgstr "wartość"
 
 #: crates/core/src/graphics.rs:1191
 msgid "view filter"
@@ -30132,7 +30132,7 @@ msgstr "{} godz. temu"
 
 #: crates/ui-egui/src/canvas.rs:8205
 msgid "{} has no void that cuts a host. Give it one in the Family Editor (a void that cuts the host, or both), then cut."
-msgstr ""
+msgstr "{} nie ma pustki przecinającej gospodarza. Dodaj ją w Edytorze rodziny (pustkę przecinającą gospodarza lub obie części), a następnie wykonaj wycięcie."
 
 #: crates/ui-egui/src/cowork.rs:302
 msgid "{} has the project for a moment, changing {}: your edits wait until they are done"
@@ -30167,7 +30167,7 @@ msgstr "{} wejściowych · {} wyjściowych · {} łącznie"
 
 #: crates/ui-egui/src/canvas.rs:8169
 msgid "{} is a curtain wall: its panels and mullions can't be joined or cut."
-msgstr ""
+msgstr "{} jest ścianą osłonową: jej panele i słupy nie mogą być połączone ani przecięte."
 
 #: crates/ui-egui/src/editor/drag_move.rs:121
 #: crates/ui-rune/src/family/tools/edit.rs:153
@@ -30297,7 +30297,7 @@ msgstr "{} nie jest skalowany: polecenie Skaluj działa na płaszczyznach i lini
 
 #: crates/ui-egui/src/canvas.rs:8203
 msgid "{} isn't set to Cut with Voids When Loaded. Turn it on in the family's Family Category and Parameters, then cut."
-msgstr ""
+msgstr "{} nie ma włączonej opcji Wytnij pustkami przy wczytaniu. Włącz ją w Kategorii i parametrach rodziny, a następnie wykonaj wycięcie."
 
 #: crates/ui-egui/src/codes.rs:198
 msgid "{} items"
@@ -30362,7 +30362,7 @@ msgstr "{} utworzono w {}"
 
 #: crates/ui-rune/src/discipline/framing_members.rs:355
 msgid "{} members made, {} changed, {} removed."
-msgstr ""
+msgstr "Utworzono {} elementów, zmieniono {}, usunięto {}."
 
 #: crates/ui-egui/src/steel.rs:299
 #: crates/ui-rune/src/discipline/quantities.rs:244
@@ -30396,7 +30396,7 @@ msgstr "Jeszcze {} wierszy: zapisz plik, aby zobaczyć wszystkie."
 
 #: crates/ui-egui/src/editor/edit_label.rs:104
 msgid "{} of part {}: words on one line, without braces."
-msgstr ""
+msgstr "{} części {}: słowa w jednym wierszu, bez nawiasów klamrowych."
 
 #: crates/ui-egui/src/groups.rs:159
 msgid "{} of the selection left out"
@@ -30546,7 +30546,7 @@ msgstr "Zaznaczono {}."
 
 #: crates/ui-egui/src/canvas.rs:8168
 msgid "{} stands in a curtain wall's panel: it can't be joined or cut."
-msgstr ""
+msgstr "{} znajduje się w panelu ściany osłonowej: nie może być połączony ani przecięty."
 
 #: crates/ui-egui/src/steel.rs:231
 #: crates/ui-rune/src/discipline/quantities.rs:181
@@ -30606,7 +30606,7 @@ msgstr "{} elementów nie ma konstrukcji nośnej."
 
 #: crates/ui-egui/src/site/mod.rs:435
 msgid "{} used the default height"
-msgstr ""
+msgstr "{} użyto domyślnej wysokości"
 
 #: crates/ui-egui/src/export/mod.rs:593
 msgid "{} views and sheets, a file each"
@@ -31112,7 +31112,7 @@ msgstr "Koryto kablowe"
 #: crates/ui-rune/src/props/names.rs:22
 msgctxt "category"
 msgid "Camera"
-msgstr ""
+msgstr "Kamera"
 
 #: crates/ui-egui/src/lang.rs:335
 #: crates/ui-rune/src/props/names.rs:28
@@ -31268,7 +31268,7 @@ msgstr "Element konstrukcyjny"
 #: crates/ui-rune/src/props/names.rs:56
 msgctxt "category"
 msgid "Framing System"
-msgstr ""
+msgstr "System szkieletowy"
 
 #: crates/ui-egui/src/lang.rs:334
 #: crates/ui-rune/src/props/names.rs:27
@@ -31550,7 +31550,7 @@ msgstr "Tabela tekstowa"
 #: crates/ui-egui/src/lang.rs:330
 msgctxt "category"
 msgid "Title Block"
-msgstr ""
+msgstr "Blok tytułowy"
 
 #: crates/ui-egui/src/lang.rs:359
 #: crates/ui-rune/src/props/names.rs:52
@@ -31628,7 +31628,7 @@ msgstr "Kable"
 #: crates/ui-rune/src/props/names.rs:22
 msgctxt "category-plural"
 msgid "Cameras"
-msgstr ""
+msgstr "Kamery"
 
 #: crates/ui-egui/src/lang.rs:335
 #: crates/ui-rune/src/props/names.rs:28
@@ -31765,7 +31765,7 @@ msgstr "Fundamenty"
 #: crates/ui-rune/src/props/names.rs:57
 msgctxt "category-plural"
 msgid "Framing"
-msgstr ""
+msgstr "Szkielety"
 
 #: crates/ui-egui/src/lang.rs:364
 #: crates/ui-rune/src/props/names.rs:58
@@ -31776,7 +31776,7 @@ msgstr "Elementy konstrukcyjne"
 #: crates/ui-rune/src/props/names.rs:56
 msgctxt "category-plural"
 msgid "Framing Systems"
-msgstr ""
+msgstr "Systemy szkieletowe"
 
 #: crates/ui-egui/src/lang.rs:363
 #: crates/ui-rune/src/props/names.rs:55
@@ -32070,7 +32070,7 @@ msgstr "Tabele tekstowe"
 #: crates/ui-egui/src/lang.rs:330
 msgctxt "category-plural"
 msgid "Title Blocks"
-msgstr ""
+msgstr "Bloki tytułowe"
 
 #: crates/ui-egui/src/lang.rs:359
 #: crates/ui-rune/src/props/names.rs:52
@@ -32111,7 +32111,7 @@ msgstr "Przewody"
 #: crates/ui-egui/src/lib.rs:7777
 msgctxt "geometry"
 msgid "Join"
-msgstr ""
+msgstr "Połącz"
 
 #: crates/core/src/triad.rs:113
 msgctxt "side"
